@@ -3,7 +3,7 @@
 
 package:
   name: r-hdanova
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e441814526f1257232bc85bb6e87f61c8776f2b731baa81383390e1e071a75ac
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
